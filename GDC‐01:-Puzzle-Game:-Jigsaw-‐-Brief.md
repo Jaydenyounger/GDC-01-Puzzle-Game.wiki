@@ -24,11 +24,12 @@ Game Level Requirements
      - level 3(Gimick level): a 10 by 10 grid showcasing the end of reality
 
 Game Objects
+
       - Tile:
             A segment that fills out the board and contains part of an image
 
       - action count:
-            A number of the amount of inputs presses that it takes to complete an image.
+            A number of the amount of input presses that it takes to complete an image.
 
       - Timer:
            Shows the time that it takes to complete a puzzle.
