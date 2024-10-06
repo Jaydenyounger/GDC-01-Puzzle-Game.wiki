@@ -57,5 +57,5 @@ Game End Conditions
      piece seamlessly contributes to the overall picture.
 
 Sample Concept Art
-
-Include placeholders for concept art or sketches that illustrate your game's visual style and key elements.
+![i1](https://github.com/user-attachments/assets/b67577e0-644c-4530-8d79-9c2d748ab6d9)
+![i2](https://github.com/user-attachments/assets/6d0699c9-88f2-4414-b50f-253b6120326d)
