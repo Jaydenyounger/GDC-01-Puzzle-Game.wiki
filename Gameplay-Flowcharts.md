@@ -1,7 +1,7 @@
 ### Puzzle Flowchart
 ![Jigsaw Puzzle Gameplay loop](https://github.com/user-attachments/assets/c23b973c-dcb3-493e-85ee-c4666eb085a5)
 
-The jigsaw puzzle operates on a straightforward loop mechanic, wherein players meticulously manipulate and reposition each puzzle piece to assemble a cohesive image.
+The jigsaw puzzle operates on a straightforward loop mechanic, where the players meticulously manipulate and reposition each puzzle piece to assemble a cohesive image.
 
 Puzzle Flowchart:
 
