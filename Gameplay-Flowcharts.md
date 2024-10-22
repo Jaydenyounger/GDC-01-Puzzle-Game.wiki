@@ -25,3 +25,6 @@ Puzzle Flowchart:
        You completed the puzzle: Play a sound effect and display the results on a UI.
 
 ### Obstacle Flowchart
+![Jigsaw Puzzle Obstical loop drawio](https://github.com/user-attachments/assets/02a3f19c-be91-4656-ba73-4e5c1351baf8)
+
+       In order to place a puzzle piece, there needs to be an open space on the board. The presence of other puzzle pieces or the board itself can prevent the player from being able to place a puzzle piece into a particular spot.
